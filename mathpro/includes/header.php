@@ -1,0 +1,1 @@
+<?php echo '<!DOCTYPE html><html><head><title>MathPro</title></head><body>'; ?>

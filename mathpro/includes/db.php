@@ -1,0 +1,2 @@
+<?php
+// DB connection placeholder
